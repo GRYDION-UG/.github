@@ -15,7 +15,7 @@ GRYDION combines software analytics with hardware correction to reduce loss-ener
 - Discussions handle design questions and decisions before they become issues.
 - All changes to `main` go through pull requests.
 
-See our [workflow standards](../docs/github-workflow-standards.md) for branching, review, and issue conventions.
+See our [contributing guide](../CONTRIBUTING.md) and [workflow standards](../docs/github-workflow-standards.md) for branching, review, and issue conventions.
 
 ### Links
 
