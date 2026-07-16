@@ -119,4 +119,4 @@ These are not yet decided and should go through Discussions before being added a
 
 ---
 
-*This document is itself a candidate for a GitHub Discussion if any section is contested. Propose changes as a PR against this file.*
+*This document is itself a candidate for a GitHub Discussion if any section is contested. Propose changes as a PR against `docs/github-workflow-standards.md` in the `.github` org repository.*
